@@ -11,4 +11,5 @@ export const LOGOS = [
   { name: "Creative Lab", src: "/assets/logo/creative-lab.webp" },
   { name: "Vision Lab", src: "/assets/logo/vision-lab.webp" },
   { name: "Vision Works", src: "/assets/logo/vision-works.webp" },
+  { name: "Sims House", src: "/assets/logo/sims-house.webp" },
 ];

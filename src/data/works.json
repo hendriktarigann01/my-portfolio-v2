@@ -1639,6 +1639,62 @@
         "demo": "http://metland-cikarang.vercel.app/",
         "repo": ""
       }
+    },
+    {
+      "name": "Sims House",
+      "slug": "sims-house",
+      "stack": "Astro",
+      "category": "landing",
+      "status": "active",
+      "summary": "A warm, interactive culinary landing page for Sims House  -  showcasing homemade pumpkin & potato donuts, catering packages, hampers, and direct WhatsApp ordering.",
+      "description": "Sims House is a bespoke landing page built with Astro for a homemade culinary brand specializing in pumpkin and potato donuts (Tabur, Klasik, Bomboloni), catering packages (Nasi Kotak, Nasi Besek, Tumpeng, Nasi Liwet), and curated hampers & pastries. The page features an interactive orbital menu showcase at the hero section, categorized product cards, brand storytelling with custom character stickers, a 3-step ordering guide, Schema.org Bakery structured data, and pre-filled WhatsApp order integration.",
+      "problem": "Customers browsing homemade donuts, catering, and hampers via chat often struggled to see all menu variants, flavor options, and ordering steps in one place before placing a pre-order.",
+      "solution": "A fast, static-generated Astro landing page with an interactive orbital category switcher, clear menu breakdowns, and pre-filled WhatsApp CTAs that take customers directly from browsing to ordering.",
+      "highlights": [
+        "Interactive orbital hero showcase switching between Donat Tabur, Donat Klasik, Bomboloni, Catering, and Kue & Snack Box",
+        "Structured menu sections for donuts, catering packages, and hampers & pastries",
+        "Pre-filled WhatsApp order integration directly tied to each selected category",
+        "Schema.org Bakery & Menu JSON-LD structured data for local SEO",
+        "Lightweight static build with Astro, custom CSS, and responsive mobile drawer navigation"
+      ],
+      "features": [
+        "Interactive orbital menu switcher in the hero section",
+        "Categorized showcase for donuts, catering, and hampers",
+        "3-step pre-order guide and direct WhatsApp CTA links"
+      ],
+      "techStack": [
+        "Astro",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Schema.org JSON-LD"
+      ],
+      "images": [
+        {
+          "url": "/assets/landing-pages/sims-house/1.webp",
+          "title": "Sims House - Interactive Orbital Hero Showcase"
+        },
+        {
+          "url": "/assets/landing-pages/sims-house/2.webp",
+          "title": "Sims House - Donat Labu & Kentang Variants"
+        },
+        {
+          "url": "/assets/landing-pages/sims-house/3.webp",
+          "title": "Sims House - Catering Rumahan Packages"
+        },
+        {
+          "url": "/assets/landing-pages/sims-house/4.webp",
+          "title": "Sims House - Hampers & Aneka Kue"
+        },
+        {
+          "url": "/assets/landing-pages/sims-house/5.webp",
+          "title": "Sims House - Brand Story & WhatsApp Order Flow"
+        }
+      ],
+      "links": {
+        "demo": "https://simshouse.biz.id/",
+        "repo": ""
+      }
     }
   ]
 }
