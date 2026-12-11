@@ -1,46 +1,10 @@
 {
-  "updatedAt": "2026-12-10T10:58:51.239Z",
-  "formattedUpdatedAt": "Diperbarui 10 Desember 2026 pukul 17.58 WIB",
+  "updatedAt": "2026-12-11T11:53:08.607Z",
+  "formattedUpdatedAt": "Diperbarui 11 Desember 2026 pukul 18.53 WIB",
   "daily": [
     {
-      "id": "daily-langbot-app-langbot",
-      "rank": 1,
-      "name": "langbot-app/LangBot",
-      "owner": "langbot-app",
-      "repoName": "LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 21057,
-      "forks": 1984,
-      "starsPeriod": 265,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-      }
-    },
-    {
-      "id": "daily-magnitudedev-magnitude",
-      "rank": 2,
-      "name": "magnitudedev/magnitude",
-      "owner": "magnitudedev",
-      "repoName": "magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15635,
-      "forks": 1292,
-      "starsPeriod": 1598,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
-      }
-    },
-    {
       "id": "daily-mksglu-context-mode",
-      "rank": 3,
+      "rank": 1,
       "name": "mksglu/context-mode",
       "owner": "mksglu",
       "repoName": "context-mode",
@@ -48,48 +12,84 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 35625,
-      "forks": 2448,
-      "starsPeriod": 114,
+      "stars": 36131,
+      "forks": 2461,
+      "starsPeriod": 469,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
       }
     },
     {
-      "id": "daily-forcedotcom-sf-skills",
-      "rank": 4,
-      "name": "forcedotcom/sf-skills",
-      "owner": "forcedotcom",
-      "repoName": "sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 1226,
-      "forks": 422,
-      "starsPeriod": 4,
+      "id": "daily-cloudflare-security-audit-skill",
+      "rank": 2,
+      "name": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "repoName": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 84422,
+      "forks": 5788,
+      "starsPeriod": 453,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+        "overview": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
       }
     },
     {
-      "id": "daily-nousresearch-hermes-agent",
-      "rank": 5,
-      "name": "NousResearch/hermes-agent",
-      "owner": "NousResearch",
-      "repoName": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "id": "daily-langbot-app-langbot",
+      "rank": 3,
+      "name": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "repoName": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 269836,
-      "forks": 61617,
-      "starsPeriod": 376,
+      "stars": 22601,
+      "forks": 2141,
+      "starsPeriod": 1555,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "The agent that grows with you"
+        "overview": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+      }
+    },
+    {
+      "id": "daily-koala73-worldmonitor",
+      "rank": 4,
+      "name": "koala73/worldmonitor",
+      "owner": "koala73",
+      "repoName": "worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 92633,
+      "forks": 14515,
+      "starsPeriod": 673,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      }
+    },
+    {
+      "id": "daily-kkkkhazix-khazix-skills",
+      "rank": 5,
+      "name": "KKKKhazix/khazix-skills",
+      "owner": "KKKKhazix",
+      "repoName": "khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 23320,
+      "forks": 2439,
+      "starsPeriod": 175,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
       }
     },
     {
@@ -102,71 +102,35 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 68988,
-      "forks": 8290,
-      "starsPeriod": 1573,
+      "stars": 70211,
+      "forks": 8551,
+      "starsPeriod": 1288,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Hindsight: Agent Memory That Learns"
       }
     },
     {
-      "id": "daily-xiaomingx-ai-money-maker-handbook",
+      "id": "daily-forcedotcom-sf-skills",
       "rank": 7,
-      "name": "XiaomingX/ai-money-maker-handbook",
-      "owner": "XiaomingX",
-      "repoName": "ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "language": "CSS",
-      "languageColor": "#563d7c",
-      "stars": 10449,
-      "forks": 953,
-      "starsPeriod": 232,
+      "name": "forcedotcom/sf-skills",
+      "owner": "forcedotcom",
+      "repoName": "sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 1439,
+      "forks": 490,
+      "starsPeriod": 213,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
-      }
-    },
-    {
-      "id": "daily-zed-industries-gpui",
-      "rank": 8,
-      "name": "zed-industries/gpui",
-      "owner": "zed-industries",
-      "repoName": "gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3947,
-      "forks": 93,
-      "starsPeriod": 918,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-      }
-    },
-    {
-      "id": "daily-koala73-worldmonitor",
-      "rank": 9,
-      "name": "koala73/worldmonitor",
-      "owner": "koala73",
-      "repoName": "worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 91943,
-      "forks": 14406,
-      "starsPeriod": 104,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+        "overview": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
       }
     },
     {
       "id": "daily-minimax-ai-minimax-code",
-      "rank": 10,
+      "rank": 8,
       "name": "MiniMax-AI/minimax-code",
       "owner": "MiniMax-AI",
       "repoName": "minimax-code",
@@ -174,73 +138,145 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 2778,
-      "forks": 348,
-      "starsPeriod": 200,
+      "stars": 3195,
+      "forks": 431,
+      "starsPeriod": 413,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
       }
     },
     {
-      "id": "daily-elastic-elasticsearch",
-      "rank": 11,
-      "name": "elastic/elasticsearch",
-      "owner": "elastic",
-      "repoName": "elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": 79329,
-      "forks": 26192,
-      "starsPeriod": 202,
+      "id": "daily-mervinpraison-praisonai",
+      "rank": 9,
+      "name": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "repoName": "PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 9932,
+      "forks": 1691,
+      "starsPeriod": 24,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "Free and Open Source, Distributed, RESTful Search Engine"
+        "overview": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
       }
     },
     {
-      "id": "daily-purpledoubled-locally-uncensored",
-      "rank": 12,
-      "name": "PurpleDoubleD/locally-uncensored",
-      "owner": "PurpleDoubleD",
-      "repoName": "locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 6791,
-      "forks": 980,
-      "starsPeriod": 504,
+      "id": "daily-dietrichgebert-ponytail",
+      "rank": 10,
+      "name": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "repoName": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 208831,
+      "forks": 12135,
+      "starsPeriod": 645,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+        "overview": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      }
+    },
+    {
+      "id": "daily-weave-os-router",
+      "rank": 11,
+      "name": "weave-os/router",
+      "owner": "weave-os",
+      "repoName": "router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5848,
+      "forks": 298,
+      "starsPeriod": 65,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+      }
+    },
+    {
+      "id": "daily-pathofbuildingcommunity-pathofbuilding-poe2",
+      "rank": 12,
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "owner": "PathOfBuildingCommunity",
+      "repoName": "PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "languageColor": "#888888",
+      "stars": 2031,
+      "forks": 562,
+      "starsPeriod": 12,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Repositori open-source PathOfBuildingCommunity/PathOfBuilding-PoE2 berbasis Lua untuk pengembangan aplikasi modern."
+      }
+    },
+    {
+      "id": "daily-xiaomingx-ai-money-maker-handbook",
+      "rank": 13,
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "repoName": "ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "languageColor": "#563d7c",
+      "stars": 11778,
+      "forks": 1079,
+      "starsPeriod": 1312,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+      }
+    },
+    {
+      "id": "daily-zed-industries-gpui",
+      "rank": 14,
+      "name": "zed-industries/gpui",
+      "owner": "zed-industries",
+      "repoName": "gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5052,
+      "forks": 189,
+      "starsPeriod": 1078,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+      }
+    },
+    {
+      "id": "daily-xtool-org-xtool",
+      "rank": 15,
+      "name": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "repoName": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "languageColor": "#888888",
+      "stars": 17185,
+      "forks": 1122,
+      "starsPeriod": 531,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
       }
     }
   ],
   "weekly": [
     {
-      "id": "weekly-thesysdev-openui",
-      "rank": 1,
-      "name": "thesysdev/openui",
-      "owner": "thesysdev",
-      "repoName": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 22285,
-      "forks": 1738,
-      "starsPeriod": 6157,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "The Open Standard for Generative UI"
-      }
-    },
-    {
       "id": "weekly-magnitudedev-magnitude",
-      "rank": 2,
+      "rank": 1,
       "name": "magnitudedev/magnitude",
       "owner": "magnitudedev",
       "repoName": "magnitude",
@@ -248,9 +284,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 15635,
-      "forks": 1292,
-      "starsPeriod": 4609,
+      "stars": 17137,
+      "forks": 1461,
+      "starsPeriod": 6347,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
@@ -258,7 +294,7 @@
     },
     {
       "id": "weekly-jesdga95-basalt",
-      "rank": 3,
+      "rank": 2,
       "name": "jesdga95/basalt",
       "owner": "jesdga95",
       "repoName": "basalt",
@@ -266,53 +302,35 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 5395,
-      "forks": 1013,
-      "starsPeriod": 2308,
+      "stars": 5898,
+      "forks": 1075,
+      "starsPeriod": 2859,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Local inference engine optimized for NVIDIA Blackwell"
       }
     },
     {
-      "id": "weekly-andrewyng-openworker",
-      "rank": 4,
-      "name": "andrewyng/openworker",
-      "owner": "andrewyng",
-      "repoName": "openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 22736,
-      "forks": 3349,
-      "starsPeriod": 2660,
+      "id": "weekly-thesysdev-openui",
+      "rank": 3,
+      "name": "thesysdev/openui",
+      "owner": "thesysdev",
+      "repoName": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 22626,
+      "forks": 1759,
+      "starsPeriod": 5893,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "Repositori open-source andrewyng/openworker berbasis Python untuk pengembangan aplikasi modern."
-      }
-    },
-    {
-      "id": "weekly-voltagent-awesome-design-md",
-      "rank": 5,
-      "name": "VoltAgent/awesome-design-md",
-      "owner": "VoltAgent",
-      "repoName": "awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "Other",
-      "languageColor": "#a0aab2",
-      "stars": 138431,
-      "forks": 15100,
-      "starsPeriod": 7360,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+        "overview": "The Open Standard for Generative UI"
       }
     },
     {
       "id": "weekly-niko1221-strata",
-      "rank": 6,
+      "rank": 4,
       "name": "Niko1221/Strata",
       "owner": "Niko1221",
       "repoName": "Strata",
@@ -320,143 +338,53 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 59370,
-      "forks": 6861,
-      "starsPeriod": 8593,
+      "stars": 60250,
+      "forks": 6953,
+      "starsPeriod": 9398,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
       }
     },
     {
-      "id": "weekly-bitcoin-bitcoin",
-      "rank": 7,
-      "name": "bitcoin/bitcoin",
-      "owner": "bitcoin",
-      "repoName": "bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 92295,
-      "forks": 39871,
-      "starsPeriod": 1541,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Bitcoin Core integration/staging tree"
-      }
-    },
-    {
-      "id": "weekly-stablyai-orca",
-      "rank": 8,
-      "name": "stablyai/orca",
-      "owner": "stablyai",
-      "repoName": "orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 171283,
-      "forks": 10992,
-      "starsPeriod": 17969,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-      }
-    },
-    {
-      "id": "weekly-jundot-omlx",
-      "rank": 9,
-      "name": "jundot/omlx",
-      "owner": "jundot",
-      "repoName": "omlx",
-      "url": "https://github.com/jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "id": "weekly-andrewyng-openworker",
+      "rank": 5,
+      "name": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "repoName": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 25327,
-      "forks": 2622,
-      "starsPeriod": 1097,
+      "stars": 23058,
+      "forks": 3401,
+      "starsPeriod": 2909,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+        "overview": "Repositori open-source andrewyng/openworker berbasis Python untuk pengembangan aplikasi modern."
       }
     },
     {
-      "id": "weekly-infisical-infisical",
-      "rank": 10,
-      "name": "Infisical/infisical",
-      "owner": "Infisical",
-      "repoName": "infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 33577,
-      "forks": 2926,
-      "starsPeriod": 2562,
+      "id": "weekly-voltagent-awesome-design-md",
+      "rank": 6,
+      "name": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "repoName": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Other",
+      "languageColor": "#a0aab2",
+      "stars": 138959,
+      "forks": 15138,
+      "starsPeriod": 6790,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
-      }
-    },
-    {
-      "id": "weekly-laravel-rust",
-      "rank": 11,
-      "name": "laravel/rust",
-      "owner": "laravel",
-      "repoName": "rust",
-      "url": "https://github.com/laravel/rust",
-      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 3048,
-      "forks": 161,
-      "starsPeriod": 987,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Laravel Rust is a full-stack web framework for ambitious applications."
-      }
-    },
-    {
-      "id": "weekly-laravel-rust-framework",
-      "rank": 12,
-      "name": "laravel/rust-framework",
-      "owner": "laravel",
-      "repoName": "rust-framework",
-      "url": "https://github.com/laravel/rust-framework",
-      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 1177,
-      "forks": 271,
-      "starsPeriod": 366,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust."
-      }
-    },
-    {
-      "id": "weekly-arnasdon-wacrm",
-      "rank": 13,
-      "name": "ArnasDon/wacrm",
-      "owner": "ArnasDon",
-      "repoName": "wacrm",
-      "url": "https://github.com/ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 4212,
-      "forks": 7804,
-      "starsPeriod": 1118,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+        "overview": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
       }
     },
     {
       "id": "weekly-bittersecurity-decepticon",
-      "rank": 14,
+      "rank": 7,
       "name": "BitterSecurity/Decepticon",
       "owner": "BitterSecurity",
       "repoName": "Decepticon",
@@ -464,30 +392,156 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 10372,
-      "forks": 1925,
-      "starsPeriod": 2642,
+      "stars": 10853,
+      "forks": 1991,
+      "starsPeriod": 3337,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Autonomous Hacking Agent for Red Team"
       }
     },
     {
-      "id": "weekly-cursor-plugins",
-      "rank": 15,
-      "name": "cursor/plugins",
-      "owner": "cursor",
-      "repoName": "plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 22926,
-      "forks": 2704,
-      "starsPeriod": 1758,
+      "id": "weekly-jundot-omlx",
+      "rank": 8,
+      "name": "jundot/omlx",
+      "owner": "jundot",
+      "repoName": "omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 25434,
+      "forks": 2633,
+      "starsPeriod": 1179,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "Cursor plugin specification and official plugins"
+        "overview": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar"
+      }
+    },
+    {
+      "id": "weekly-infisical-infisical",
+      "rank": 9,
+      "name": "Infisical/infisical",
+      "owner": "Infisical",
+      "repoName": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 33712,
+      "forks": 2931,
+      "starsPeriod": 2610,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+      }
+    },
+    {
+      "id": "weekly-langbot-app-langbot",
+      "rank": 10,
+      "name": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "repoName": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 22601,
+      "forks": 2141,
+      "starsPeriod": 1916,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+      }
+    },
+    {
+      "id": "weekly-arnasdon-wacrm",
+      "rank": 11,
+      "name": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "repoName": "wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 4357,
+      "forks": 7868,
+      "starsPeriod": 1372,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+      }
+    },
+    {
+      "id": "weekly-stablyai-orca",
+      "rank": 12,
+      "name": "stablyai/orca",
+      "owner": "stablyai",
+      "repoName": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 174710,
+      "forks": 11236,
+      "starsPeriod": 18651,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      }
+    },
+    {
+      "id": "weekly-bitcoin-bitcoin",
+      "rank": 13,
+      "name": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "repoName": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 92342,
+      "forks": 39881,
+      "starsPeriod": 1566,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Bitcoin Core integration/staging tree"
+      }
+    },
+    {
+      "id": "weekly-jackwener-opencli",
+      "rank": 14,
+      "name": "jackwener/OpenCLI",
+      "owner": "jackwener",
+      "repoName": "OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 33112,
+      "forks": 3325,
+      "starsPeriod": 1540,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
+      }
+    },
+    {
+      "id": "weekly-unslothai-unsloth",
+      "rank": 15,
+      "name": "unslothai/unsloth",
+      "owner": "unslothai",
+      "repoName": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 83248,
+      "forks": 8012,
+      "starsPeriod": 2496,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
       }
     }
   ],
@@ -502,9 +556,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 36014,
-      "forks": 13042,
-      "starsPeriod": 33995,
+      "stars": 37434,
+      "forks": 13540,
+      "starsPeriod": 34521,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
@@ -520,9 +574,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 37189,
-      "forks": 3480,
-      "starsPeriod": 31784,
+      "stars": 37482,
+      "forks": 3511,
+      "starsPeriod": 32111,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
@@ -538,9 +592,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 17655,
-      "forks": 1820,
-      "starsPeriod": 8912,
+      "stars": 17803,
+      "forks": 1828,
+      "starsPeriod": 9074,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
@@ -556,9 +610,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 17111,
-      "forks": 1393,
-      "starsPeriod": 7184,
+      "stars": 17186,
+      "forks": 1401,
+      "starsPeriod": 7241,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click."
@@ -574,9 +628,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 83024,
-      "forks": 7540,
-      "starsPeriod": 15941,
+      "stars": 83405,
+      "forks": 7575,
+      "starsPeriod": 16266,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
@@ -592,9 +646,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 46617,
-      "forks": 9396,
-      "starsPeriod": 6628,
+      "stars": 46733,
+      "forks": 9510,
+      "starsPeriod": 6655,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
@@ -610,17 +664,35 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 72368,
-      "forks": 6678,
-      "starsPeriod": 13954,
+      "stars": 72653,
+      "forks": 6701,
+      "starsPeriod": 14158,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
       }
     },
     {
-      "id": "monthly-kajisho5-ffmpeg-skill",
+      "id": "monthly-lemomo-ai-lemo-opuscar",
       "rank": 8,
+      "name": "lemomo-ai/lemo-opuscar",
+      "owner": "lemomo-ai",
+      "repoName": "lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 28194,
+      "forks": 3755,
+      "starsPeriod": 13554,
+      "periodLabel": "bulan ini",
+      "aiSummary": {
+        "overview": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的"
+      }
+    },
+    {
+      "id": "monthly-kajisho5-ffmpeg-skill",
+      "rank": 9,
       "name": "kajisho5/ffmpeg-skill",
       "owner": "kajisho5",
       "repoName": "ffmpeg-skill",
@@ -628,9 +700,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 15632,
-      "forks": 1190,
-      "starsPeriod": 10563,
+      "stars": 15887,
+      "forks": 1214,
+      "starsPeriod": 10809,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
@@ -638,7 +710,7 @@
     },
     {
       "id": "monthly-pingdotgg-t3code",
-      "rank": 9,
+      "rank": 10,
       "name": "pingdotgg/t3code",
       "owner": "pingdotgg",
       "repoName": "t3code",
@@ -646,30 +718,12 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 95255,
-      "forks": 16250,
-      "starsPeriod": 41588,
+      "stars": 96479,
+      "forks": 16423,
+      "starsPeriod": 41066,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "The best way to control Claude Code, Codex and more from any computer or phone"
-      }
-    },
-    {
-      "id": "monthly-anthropics-skills",
-      "rank": 10,
-      "name": "anthropics/skills",
-      "owner": "anthropics",
-      "repoName": "skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 206557,
-      "forks": 24180,
-      "starsPeriod": 16651,
-      "periodLabel": "bulan ini",
-      "aiSummary": {
-        "overview": "Public repository for Agent Skills"
       }
     },
     {
@@ -682,17 +736,53 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 10476,
-      "forks": 1551,
-      "starsPeriod": 6700,
+      "stars": 10586,
+      "forks": 1562,
+      "starsPeriod": 6808,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development."
       }
     },
     {
-      "id": "monthly-obsidianmd-obsidian-skills",
+      "id": "monthly-anthropics-skills",
       "rank": 12,
+      "name": "anthropics/skills",
+      "owner": "anthropics",
+      "repoName": "skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 206953,
+      "forks": 24242,
+      "starsPeriod": 15417,
+      "periodLabel": "bulan ini",
+      "aiSummary": {
+        "overview": "Public repository for Agent Skills"
+      }
+    },
+    {
+      "id": "monthly-arjun988-blender-skills",
+      "rank": 13,
+      "name": "arjun988/blender-skills",
+      "owner": "arjun988",
+      "repoName": "blender-skills",
+      "url": "https://github.com/arjun988/blender-skills",
+      "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 6770,
+      "forks": 612,
+      "starsPeriod": 4221,
+      "periodLabel": "bulan ini",
+      "aiSummary": {
+        "overview": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export."
+      }
+    },
+    {
+      "id": "monthly-obsidianmd-obsidian-skills",
+      "rank": 14,
       "name": "obsidianmd/obsidian-skills",
       "owner": "obsidianmd",
       "repoName": "obsidian-skills",
@@ -700,35 +790,17 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 57781,
-      "forks": 4041,
-      "starsPeriod": 6518,
+      "stars": 58046,
+      "forks": 4053,
+      "starsPeriod": 6508,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
       }
     },
     {
-      "id": "monthly-obra-superpowers",
-      "rank": 13,
-      "name": "obra/superpowers",
-      "owner": "obra",
-      "repoName": "superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "stars": 335749,
-      "forks": 29975,
-      "starsPeriod": 24598,
-      "periodLabel": "bulan ini",
-      "aiSummary": {
-        "overview": "An agentic skills framework & software development methodology that works."
-      }
-    },
-    {
       "id": "monthly-jingyaogong-minimind",
-      "rank": 14,
+      "rank": 15,
       "name": "jingyaogong/minimind",
       "owner": "jingyaogong",
       "repoName": "minimind",
@@ -736,73 +808,19 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 76378,
-      "forks": 9982,
-      "starsPeriod": 11466,
+      "stars": 76535,
+      "forks": 9997,
+      "starsPeriod": 11593,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
-      }
-    },
-    {
-      "id": "monthly-ladybirdbrowser-ladybird",
-      "rank": 15,
-      "name": "LadybirdBrowser/ladybird",
-      "owner": "LadybirdBrowser",
-      "repoName": "ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 71244,
-      "forks": 3450,
-      "starsPeriod": 4509,
-      "periodLabel": "bulan ini",
-      "aiSummary": {
-        "overview": "Truly independent web browser"
       }
     }
   ],
   "repositories": [
     {
-      "id": "daily-langbot-app-langbot",
-      "rank": 1,
-      "name": "langbot-app/LangBot",
-      "owner": "langbot-app",
-      "repoName": "LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 21057,
-      "forks": 1984,
-      "starsPeriod": 265,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
-      }
-    },
-    {
-      "id": "daily-magnitudedev-magnitude",
-      "rank": 2,
-      "name": "magnitudedev/magnitude",
-      "owner": "magnitudedev",
-      "repoName": "magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15635,
-      "forks": 1292,
-      "starsPeriod": 1598,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
-      }
-    },
-    {
       "id": "daily-mksglu-context-mode",
-      "rank": 3,
+      "rank": 1,
       "name": "mksglu/context-mode",
       "owner": "mksglu",
       "repoName": "context-mode",
@@ -810,48 +828,84 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 35625,
-      "forks": 2448,
-      "starsPeriod": 114,
+      "stars": 36131,
+      "forks": 2461,
+      "starsPeriod": 469,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
       }
     },
     {
-      "id": "daily-forcedotcom-sf-skills",
-      "rank": 4,
-      "name": "forcedotcom/sf-skills",
-      "owner": "forcedotcom",
-      "repoName": "sf-skills",
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 1226,
-      "forks": 422,
-      "starsPeriod": 4,
+      "id": "daily-cloudflare-security-audit-skill",
+      "rank": 2,
+      "name": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "repoName": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 84422,
+      "forks": 5788,
+      "starsPeriod": 453,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
+        "overview": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings"
       }
     },
     {
-      "id": "daily-nousresearch-hermes-agent",
-      "rank": 5,
-      "name": "NousResearch/hermes-agent",
-      "owner": "NousResearch",
-      "repoName": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "id": "daily-langbot-app-langbot",
+      "rank": 3,
+      "name": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "repoName": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 269836,
-      "forks": 61617,
-      "starsPeriod": 376,
+      "stars": 22601,
+      "forks": 2141,
+      "starsPeriod": 1555,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "The agent that grows with you"
+        "overview": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+      }
+    },
+    {
+      "id": "daily-koala73-worldmonitor",
+      "rank": 4,
+      "name": "koala73/worldmonitor",
+      "owner": "koala73",
+      "repoName": "worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 92633,
+      "forks": 14515,
+      "starsPeriod": 673,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+      }
+    },
+    {
+      "id": "daily-kkkkhazix-khazix-skills",
+      "rank": 5,
+      "name": "KKKKhazix/khazix-skills",
+      "owner": "KKKKhazix",
+      "repoName": "khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 23320,
+      "forks": 2439,
+      "starsPeriod": 175,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents"
       }
     },
     {
@@ -864,71 +918,35 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 68988,
-      "forks": 8290,
-      "starsPeriod": 1573,
+      "stars": 70211,
+      "forks": 8551,
+      "starsPeriod": 1288,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Hindsight: Agent Memory That Learns"
       }
     },
     {
-      "id": "daily-xiaomingx-ai-money-maker-handbook",
+      "id": "daily-forcedotcom-sf-skills",
       "rank": 7,
-      "name": "XiaomingX/ai-money-maker-handbook",
-      "owner": "XiaomingX",
-      "repoName": "ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "language": "CSS",
-      "languageColor": "#563d7c",
-      "stars": 10449,
-      "forks": 953,
-      "starsPeriod": 232,
+      "name": "forcedotcom/sf-skills",
+      "owner": "forcedotcom",
+      "repoName": "sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 1439,
+      "forks": 490,
+      "starsPeriod": 213,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
-      }
-    },
-    {
-      "id": "daily-zed-industries-gpui",
-      "rank": 8,
-      "name": "zed-industries/gpui",
-      "owner": "zed-industries",
-      "repoName": "gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3947,
-      "forks": 93,
-      "starsPeriod": 918,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
-      }
-    },
-    {
-      "id": "daily-koala73-worldmonitor",
-      "rank": 9,
-      "name": "koala73/worldmonitor",
-      "owner": "koala73",
-      "repoName": "worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 91943,
-      "forks": 14406,
-      "starsPeriod": 104,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
+        "overview": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
       }
     },
     {
       "id": "daily-minimax-ai-minimax-code",
-      "rank": 10,
+      "rank": 8,
       "name": "MiniMax-AI/minimax-code",
       "owner": "MiniMax-AI",
       "repoName": "minimax-code",
@@ -936,48 +954,138 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 2778,
-      "forks": 348,
-      "starsPeriod": 200,
+      "stars": 3195,
+      "forks": 431,
+      "starsPeriod": 413,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
       }
     },
     {
-      "id": "daily-elastic-elasticsearch",
-      "rank": 11,
-      "name": "elastic/elasticsearch",
-      "owner": "elastic",
-      "repoName": "elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "language": "Java",
-      "languageColor": "#b07219",
-      "stars": 79329,
-      "forks": 26192,
-      "starsPeriod": 202,
+      "id": "daily-mervinpraison-praisonai",
+      "rank": 9,
+      "name": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "repoName": "PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 9932,
+      "forks": 1691,
+      "starsPeriod": 24,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "Free and Open Source, Distributed, RESTful Search Engine"
+        "overview": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline."
       }
     },
     {
-      "id": "daily-purpledoubled-locally-uncensored",
-      "rank": 12,
-      "name": "PurpleDoubleD/locally-uncensored",
-      "owner": "PurpleDoubleD",
-      "repoName": "locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 6791,
-      "forks": 980,
-      "starsPeriod": 504,
+      "id": "daily-dietrichgebert-ponytail",
+      "rank": 10,
+      "name": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "repoName": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 208831,
+      "forks": 12135,
+      "starsPeriod": 645,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
+        "overview": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      }
+    },
+    {
+      "id": "daily-weave-os-router",
+      "rank": 11,
+      "name": "weave-os/router",
+      "owner": "weave-os",
+      "repoName": "router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5848,
+      "forks": 298,
+      "starsPeriod": 65,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change."
+      }
+    },
+    {
+      "id": "daily-pathofbuildingcommunity-pathofbuilding-poe2",
+      "rank": 12,
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "owner": "PathOfBuildingCommunity",
+      "repoName": "PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "languageColor": "#888888",
+      "stars": 2031,
+      "forks": 562,
+      "starsPeriod": 12,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Repositori open-source PathOfBuildingCommunity/PathOfBuilding-PoE2 berbasis Lua untuk pengembangan aplikasi modern."
+      }
+    },
+    {
+      "id": "daily-xiaomingx-ai-money-maker-handbook",
+      "rank": 13,
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "repoName": "ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "languageColor": "#563d7c",
+      "stars": 11778,
+      "forks": 1079,
+      "starsPeriod": 1312,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights."
+      }
+    },
+    {
+      "id": "daily-zed-industries-gpui",
+      "rank": 14,
+      "name": "zed-industries/gpui",
+      "owner": "zed-industries",
+      "repoName": "gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5052,
+      "forks": 189,
+      "starsPeriod": 1078,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀"
+      }
+    },
+    {
+      "id": "daily-xtool-org-xtool",
+      "rank": 15,
+      "name": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "repoName": "xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "languageColor": "#888888",
+      "stars": 17185,
+      "forks": 1122,
+      "starsPeriod": 531,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS."
       }
     }
   ]
