@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T16:20:25.017Z",
-  "formattedUpdatedAt": "Diperbarui 15 Desember 2026 pukul 23.20 WIB",
+  "updatedAt": "2026-12-16T10:02:19.042Z",
+  "formattedUpdatedAt": "Diperbarui 16 Desember 2026 pukul 17.02 WIB",
   "daily": [
     {
       "id": "daily-bittersecurity-decepticon",
@@ -12,9 +12,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 15235,
-      "forks": 2750,
-      "starsPeriod": 1689,
+      "stars": 17021,
+      "forks": 3014,
+      "starsPeriod": 1685,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Autonomous Hacking Agent for Red Team"
@@ -30,9 +30,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 106171,
-      "forks": 10046,
-      "starsPeriod": 3188,
+      "stars": 107657,
+      "forks": 10148,
+      "starsPeriod": 3193,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
@@ -48,9 +48,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 272769,
-      "forks": 62525,
-      "starsPeriod": 671,
+      "stars": 273306,
+      "forks": 62638,
+      "starsPeriod": 672,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "The agent that grows with you"
@@ -66,9 +66,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13670,
-      "forks": 2540,
-      "starsPeriod": 1215,
+      "stars": 14389,
+      "forks": 2580,
+      "starsPeriod": 1216,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Minecraft 26.3 rewritten in Rust."
@@ -84,9 +84,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 17091,
-      "forks": 2005,
-      "starsPeriod": 2655,
+      "stars": 18143,
+      "forks": 2134,
+      "starsPeriod": 2654,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
@@ -102,9 +102,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 338284,
-      "forks": 30199,
-      "starsPeriod": 589,
+      "stars": 338865,
+      "forks": 30235,
+      "starsPeriod": 588,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "An agentic skills framework & software development methodology that works."
@@ -120,9 +120,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 40952,
-      "forks": 2707,
-      "starsPeriod": 970,
+      "stars": 41513,
+      "forks": 2762,
+      "starsPeriod": 968,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -138,9 +138,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 49358,
-      "forks": 8269,
-      "starsPeriod": 109,
+      "stars": 49612,
+      "forks": 8302,
+      "starsPeriod": 76,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Kronos: A Foundation Model for the Language of Financial Markets"
@@ -156,9 +156,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 347957,
-      "forks": 29556,
-      "starsPeriod": 904,
+      "stars": 348862,
+      "forks": 29635,
+      "starsPeriod": 953,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Skills for Real Engineers. Straight from my .agents directory."
@@ -174,9 +174,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 1621,
-      "forks": 193,
-      "starsPeriod": 616,
+      "stars": 2172,
+      "forks": 252,
+      "starsPeriod": 621,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "A fast, native Microsoft Teams chat client."
@@ -192,9 +192,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 8993,
-      "forks": 1179,
-      "starsPeriod": 62,
+      "stars": 9434,
+      "forks": 1218,
+      "starsPeriod": 106,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "OpenAI Plugins"
@@ -212,9 +212,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 40952,
-      "forks": 2707,
-      "starsPeriod": 4998,
+      "stars": 41515,
+      "forks": 2762,
+      "starsPeriod": 5826,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -230,9 +230,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 15235,
-      "forks": 2750,
-      "starsPeriod": 4770,
+      "stars": 17025,
+      "forks": 3014,
+      "starsPeriod": 5745,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Autonomous Hacking Agent for Red Team"
@@ -248,9 +248,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 20254,
-      "forks": 1672,
-      "starsPeriod": 8440,
+      "stars": 20822,
+      "forks": 1723,
+      "starsPeriod": 7804,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
@@ -263,15 +263,15 @@
       "owner": "langbot-app",
       "repoName": "LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 24986,
-      "forks": 2345,
-      "starsPeriod": 5089,
+      "stars": 25188,
+      "forks": 2363,
+      "starsPeriod": 5036,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
+        "overview": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
       }
     },
     {
@@ -284,9 +284,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 94934,
-      "forks": 14767,
-      "starsPeriod": 3140,
+      "stars": 95113,
+      "forks": 14784,
+      "starsPeriod": 3337,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
@@ -302,9 +302,9 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 9265,
-      "forks": 1198,
-      "starsPeriod": 3737,
+      "stars": 9485,
+      "forks": 1215,
+      "starsPeriod": 3996,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required."
@@ -320,9 +320,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 12628,
-      "forks": 1064,
-      "starsPeriod": 4326,
+      "stars": 12864,
+      "forks": 1084,
+      "starsPeriod": 3050,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
@@ -338,9 +338,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 185365,
-      "forks": 11925,
-      "starsPeriod": 20076,
+      "stars": 187548,
+      "forks": 12081,
+      "starsPeriod": 19879,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
@@ -356,9 +356,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 7321,
-      "forks": 1208,
-      "starsPeriod": 3262,
+      "stars": 7531,
+      "forks": 1240,
+      "starsPeriod": 2937,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Local inference engine optimized for NVIDIA Blackwell"
@@ -374,9 +374,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 73591,
-      "forks": 9131,
-      "starsPeriod": 8313,
+      "stars": 73857,
+      "forks": 9152,
+      "starsPeriod": 8856,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Hindsight: Agent Memory That Learns"
@@ -392,9 +392,9 @@
       "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 84152,
-      "forks": 7937,
-      "starsPeriod": 2133,
+      "stars": 84300,
+      "forks": 7951,
+      "starsPeriod": 1846,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
@@ -410,9 +410,9 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 1661,
-      "forks": 472,
-      "starsPeriod": 412,
+      "stars": 1691,
+      "forks": 474,
+      "starsPeriod": 446,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools."
@@ -428,9 +428,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 272769,
-      "forks": 62525,
-      "starsPeriod": 3465,
+      "stars": 273309,
+      "forks": 62638,
+      "starsPeriod": 3788,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "The agent that grows with you"
@@ -446,9 +446,9 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 4718,
-      "forks": 322,
-      "starsPeriod": 1889,
+      "stars": 4912,
+      "forks": 335,
+      "starsPeriod": 1251,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle."
@@ -464,9 +464,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 213698,
-      "forks": 12670,
-      "starsPeriod": 6790,
+      "stars": 214282,
+      "forks": 12727,
+      "starsPeriod": 6805,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
@@ -484,9 +484,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 42493,
-      "forks": 15288,
-      "starsPeriod": 38397,
+      "stars": 43374,
+      "forks": 15601,
+      "starsPeriod": 39085,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
@@ -499,15 +499,15 @@
       "owner": "elementalsouls",
       "repoName": "Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 38590,
-      "forks": 3600,
-      "starsPeriod": 32907,
+      "stars": 38826,
+      "forks": 3621,
+      "starsPeriod": 33071,
       "periodLabel": "bulan ini",
       "aiSummary": {
-        "overview": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
+        "overview": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices."
       }
     },
     {
@@ -520,9 +520,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 47241,
-      "forks": 9892,
-      "starsPeriod": 6743,
+      "stars": 47337,
+      "forks": 9948,
+      "starsPeriod": 6804,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more"
@@ -538,9 +538,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 18174,
-      "forks": 1817,
-      "starsPeriod": 9400,
+      "stars": 18241,
+      "forks": 1822,
+      "starsPeriod": 9279,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor."
@@ -556,9 +556,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 84677,
-      "forks": 7680,
-      "starsPeriod": 17116,
+      "stars": 84908,
+      "forks": 7703,
+      "starsPeriod": 17325,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
@@ -574,9 +574,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 73805,
-      "forks": 6796,
-      "starsPeriod": 15006,
+      "stars": 74013,
+      "forks": 6817,
+      "starsPeriod": 15288,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
@@ -592,9 +592,9 @@
       "description": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 6278,
-      "forks": 575,
-      "starsPeriod": 4891,
+      "stars": 6439,
+      "forks": 580,
+      "starsPeriod": 5051,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA."
@@ -610,9 +610,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 101497,
-      "forks": 17078,
-      "starsPeriod": 40791,
+      "stars": 102322,
+      "forks": 17194,
+      "starsPeriod": 41116,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "The best way to control Claude Code, Codex and more from any computer or phone"
@@ -628,9 +628,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 25210,
-      "forks": 2924,
-      "starsPeriod": 8361,
+      "stars": 25467,
+      "forks": 2952,
+      "starsPeriod": 8931,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Cursor plugin specification and official plugins"
@@ -646,9 +646,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 77069,
-      "forks": 10049,
-      "starsPeriod": 11989,
+      "stars": 77166,
+      "forks": 10062,
+      "starsPeriod": 12099,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours."
@@ -664,9 +664,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 208326,
-      "forks": 24405,
-      "starsPeriod": 14166,
+      "stars": 208569,
+      "forks": 24424,
+      "starsPeriod": 13920,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Public repository for Agent Skills"
@@ -682,9 +682,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 16921,
-      "forks": 1289,
-      "starsPeriod": 11181,
+      "stars": 17102,
+      "forks": 1300,
+      "starsPeriod": 11193,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
@@ -700,9 +700,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 338284,
-      "forks": 30199,
-      "starsPeriod": 24353,
+      "stars": 338866,
+      "forks": 30235,
+      "starsPeriod": 24466,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "An agentic skills framework & software development methodology that works."
@@ -718,9 +718,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 185365,
-      "forks": 11925,
-      "starsPeriod": 58260,
+      "stars": 187549,
+      "forks": 12081,
+      "starsPeriod": 60391,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
@@ -736,9 +736,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "Other",
       "languageColor": "#a0aab2",
-      "stars": 140811,
-      "forks": 15260,
-      "starsPeriod": 13525,
+      "stars": 141219,
+      "forks": 15286,
+      "starsPeriod": 13667,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
@@ -756,9 +756,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 15235,
-      "forks": 2750,
-      "starsPeriod": 1689,
+      "stars": 17021,
+      "forks": 3014,
+      "starsPeriod": 1685,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Autonomous Hacking Agent for Red Team"
@@ -774,9 +774,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 106171,
-      "forks": 10046,
-      "starsPeriod": 3188,
+      "stars": 107657,
+      "forks": 10148,
+      "starsPeriod": 3193,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
@@ -792,9 +792,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 272769,
-      "forks": 62525,
-      "starsPeriod": 671,
+      "stars": 273306,
+      "forks": 62638,
+      "starsPeriod": 672,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "The agent that grows with you"
@@ -810,9 +810,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13670,
-      "forks": 2540,
-      "starsPeriod": 1215,
+      "stars": 14389,
+      "forks": 2580,
+      "starsPeriod": 1216,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Minecraft 26.3 rewritten in Rust."
@@ -828,9 +828,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 17091,
-      "forks": 2005,
-      "starsPeriod": 2655,
+      "stars": 18143,
+      "forks": 2134,
+      "starsPeriod": 2654,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls"
@@ -846,9 +846,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 338284,
-      "forks": 30199,
-      "starsPeriod": 589,
+      "stars": 338865,
+      "forks": 30235,
+      "starsPeriod": 588,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "An agentic skills framework & software development methodology that works."
@@ -864,9 +864,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 40952,
-      "forks": 2707,
-      "starsPeriod": 970,
+      "stars": 41513,
+      "forks": 2762,
+      "starsPeriod": 968,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry."
@@ -882,9 +882,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 49358,
-      "forks": 8269,
-      "starsPeriod": 109,
+      "stars": 49612,
+      "forks": 8302,
+      "starsPeriod": 76,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Kronos: A Foundation Model for the Language of Financial Markets"
@@ -900,9 +900,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 347957,
-      "forks": 29556,
-      "starsPeriod": 904,
+      "stars": 348862,
+      "forks": 29635,
+      "starsPeriod": 953,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Skills for Real Engineers. Straight from my .agents directory."
@@ -918,9 +918,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 1621,
-      "forks": 193,
-      "starsPeriod": 616,
+      "stars": 2172,
+      "forks": 252,
+      "starsPeriod": 621,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "A fast, native Microsoft Teams chat client."
@@ -936,9 +936,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 8993,
-      "forks": 1179,
-      "starsPeriod": 62,
+      "stars": 9434,
+      "forks": 1218,
+      "starsPeriod": 106,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "OpenAI Plugins"
