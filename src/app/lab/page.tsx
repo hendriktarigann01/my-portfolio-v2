@@ -7,6 +7,7 @@ import {
   ArrowUpRight,
   TrendingUp,
   GraduationCap,
+  Gamepad2,
 } from "lucide-react";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { GlassCard } from "@/components/ui/GlassCard";
@@ -61,6 +62,25 @@ const LAB_PROJECTS: LabProject[] = [
     tags: ["CAT BKN Engine", "Local State", "100 Min Timer"],
     href: "/lab/cat-simulator",
     icon: GraduationCap,
+  },
+  {
+    id: "arcade",
+    title: {
+      id: "Arcade",
+      en: "Arcade",
+    },
+    description: {
+      id: "Koleksi 7 mini-game interaktif bergaya konsol yang dioptimalkan untuk layar sentuh mobile, lengkap dengan leaderboard global.",
+      en: "A collection of 7 console-styled interactive mini-games optimized for mobile touch controls, complete with a global leaderboard.",
+    },
+    status: "live",
+    statusLabel: {
+      id: "Aktif",
+      en: "Live",
+    },
+    tags: ["7 Games", "Mobile-First", "Leaderboard"],
+    href: "/lab/arcade",
+    icon: Gamepad2,
   },
 ];
 

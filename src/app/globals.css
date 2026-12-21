@@ -71,14 +71,16 @@
 }
 
 @media (pointer: fine) {
-  body:not(.cat-simulator-mode) *,
-  body:not(.cat-simulator-mode) *::before,
-  body:not(.cat-simulator-mode) *::after {
+  body:not(.cat-simulator-mode):not(.arcade-mode) *,
+  body:not(.cat-simulator-mode):not(.arcade-mode) *::before,
+  body:not(.cat-simulator-mode):not(.arcade-mode) *::after {
     cursor: none !important;
   }
 
   body.cat-simulator-mode,
-  body.cat-simulator-mode * {
+  body.cat-simulator-mode *,
+  body.arcade-mode,
+  body.arcade-mode * {
     cursor: auto !important;
   }
 
@@ -87,9 +89,39 @@
   body.cat-simulator-mode input,
   body.cat-simulator-mode textarea,
   body.cat-simulator-mode select,
-  body.cat-simulator-mode [role="button"] {
+  body.cat-simulator-mode [role="button"],
+  body.arcade-mode button,
+  body.arcade-mode a,
+  body.arcade-mode input,
+  body.arcade-mode textarea,
+  body.arcade-mode select,
+  body.arcade-mode [role="button"] {
     cursor: pointer !important;
   }
+}
+
+body.arcade-mode {
+  background-color: #09090b;
+  color: #f4f4f5;
+  overscroll-behavior: none;
+}
+
+body.arcade-mode ::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+body.arcade-mode ::-webkit-scrollbar-thumb {
+  background: #27272a;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 html {
