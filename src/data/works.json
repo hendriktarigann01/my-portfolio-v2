@@ -408,6 +408,74 @@
   ],
   "interactive": [
     {
+      "name": "Zoolynk",
+      "slug": "zoolynk",
+      "stack": "TypeScript",
+      "category": "interactive",
+      "focus": "3D web game, interactive edutainment",
+      "summary": "An interactive 3D wildlife exploration web game for children ages 3-12 featuring 3 open-world biomes (60 species), Indonesian voice narration, a wildlife encyclopedia, and a PIN-locked parent dashboard.",
+      "description": "Zoolynk is a browser-based 3D edutainment game built with Next.js, React Three Fiber, and Three.js. Children explore three open-world Indonesian biomes — Terumbu Karang (submarine), Hutan Tropis Indonesia (drone), and Sungai & Rawa (riverboat) — to discover 60 wildlife species through guided story slides with Indonesian voice sprites, interactive mini-games, and adaptive quizzes. It includes a 2D wildlife encyclopedia (/koleksi) with real-world size comparisons and animal calls, daily goals, 12 achievement stickers, biome-specific Web Audio ambient soundscapes, PWA offline caching, and a dedicated Parent Area (/orang-tua) with multi-child profiles, play-time reminders, PIN lock, learning insights, and optional Supabase sync.",
+      "problem": "Educational wildlife apps for children are often passive 2D flashcards or heavy native downloads filled with ads, offering little spatial exploration or parental oversight.",
+      "solution": "A lightweight, ad-free 3D web game optimized with strict per-region asset (< 8 MB) and GLB triangle (<= 10k) budgets, combining open-world exploration, Indonesian voice storytelling, and PWA caching with a PIN-protected parent dashboard.",
+      "highlights": [
+        "3 open-world 3D biomes: Terumbu Karang (submarine), Hutan Tropis Indonesia (drone), and Sungai & Rawa (riverboat)",
+        "60 Indonesian wildlife species with story slides and Indonesian voice sprites",
+        "2D wildlife encyclopedia (/koleksi) with real-world size comparisons and animal calls",
+        "Parent Area (/orang-tua) with multi-child profiles, PIN lock, play-time reminders, and learning insights",
+        "Biome-specific Web Audio API ambient soundscapes with separate volume controls",
+        "PWA manifest and service worker caching for 3D models, audio sprites, and wildlife cards",
+        "Strict asset budget enforcement (< 8 MB per region, <= 10k triangles per GLB)"
+      ],
+      "features": [
+        "Age-adaptive guided discovery loop (3-4, 5-6, 7+ years)",
+        "Open-world 3D biome navigation with minimap and elevation controls",
+        "Interactive mini-games and adaptive quizzes",
+        "Daily goals and 12 achievement stickers",
+        "2D wildlife encyclopedia (/koleksi) with biome and discovery filters",
+        "Parent Area (/orang-tua) with math gate, 4-digit PIN lock, and optional Supabase sync",
+        "Unit tests (Vitest) and end-to-end tests (Playwright)"
+      ],
+      "techStack": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Three.js",
+        "React Three Fiber",
+        "Drei",
+        "Web Audio API",
+        "Zustand",
+        "Zod",
+        "Framer Motion",
+        "Tailwind CSS v4",
+        "Supabase",
+        "PWA",
+        "Vitest",
+        "Playwright"
+      ],
+      "images": [
+        {
+          "url": "/assets/interactive/zoolynk/1.webp",
+          "title": "Zoolynk - Home & Biome Selection"
+        },
+        {
+          "url": "/assets/interactive/zoolynk/2.webp",
+          "title": "Zoolynk - 3D Open-World Exploration"
+        },
+        {
+          "url": "/assets/interactive/zoolynk/3.webp",
+          "title": "Zoolynk - Wildlife Encyclopedia"
+        },
+        {
+          "url": "/assets/interactive/zoolynk/4.webp",
+          "title": "Zoolynk - Parent Dashboard"
+        }
+      ],
+      "links": {
+        "demo": "https://zoolynk.vercel.app/",
+        "repo": ""
+      }
+    },
+    {
       "name": "MJS Memory Card",
       "slug": "mjs-memory-card",
       "stack": "TypeScript",

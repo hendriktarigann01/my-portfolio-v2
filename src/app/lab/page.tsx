@@ -8,6 +8,7 @@ import {
   TrendingUp,
   GraduationCap,
   Gamepad2,
+  Compass,
 } from "lucide-react";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { GlassCard } from "@/components/ui/GlassCard";
@@ -21,6 +22,7 @@ interface LabProject {
   statusLabel: Record<"id" | "en", string>;
   tags: string[];
   href: string;
+  external?: boolean;
   icon: typeof FlaskConical;
 }
 
@@ -82,6 +84,26 @@ const LAB_PROJECTS: LabProject[] = [
     href: "/lab/arcade",
     icon: Gamepad2,
   },
+  {
+    id: "zoolynk",
+    title: {
+      id: "Zoolynk 3D",
+      en: "Zoolynk 3D",
+    },
+    description: {
+      id: "Game eksplorasi satwa 3D interaktif untuk anak usia 3-12 tahun dengan 3 bioma open-world (60 spesies), narasi suara Indonesia, ensiklopedia satwa, dan area orang tua.",
+      en: "Interactive 3D wildlife exploration web game for kids aged 3-12 featuring 3 open-world biomes (60 species), Indonesian voice narration, wildlife encyclopedia, and parent area.",
+    },
+    status: "live",
+    statusLabel: {
+      id: "Aktif",
+      en: "Live",
+    },
+    tags: ["Three.js 3D", "Edutainment", "PWA"],
+    href: "https://zoolynk.vercel.app/",
+    external: true,
+    icon: Compass,
+  },
 ];
 
 export default function LabPage() {
@@ -123,6 +145,55 @@ export default function LabPage() {
           {LAB_PROJECTS.map((project, idx) => {
             const Icon = project.icon;
 
+            const card = (
+              <GlassCard
+                interactive
+                className="p-6 md:p-8 h-full flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-4 mb-6">
+                    <div className="w-12 h-12 rounded-xl bg-(--card-bg) border border-(--card-border) flex items-center justify-center text-(--accent) group-hover:scale-110 transition-transform">
+                      <Icon size={24} />
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                      <span className="text-[10px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full border border-(--card-border) bg-(--card-bg) text-(--accent)">
+                        {project.statusLabel[lang]}
+                      </span>
+                      <span className="p-2 rounded-lg text-(--text-subtle) group-hover:text-(--text-primary) transition-colors">
+                        <ArrowUpRight size={18} />
+                      </span>
+                    </div>
+                  </div>
+
+                  <h2
+                    className="text-xl font-bold text-(--accent) mb-3 group-hover:opacity-90 transition-opacity"
+                    style={{ fontFamily: "var(--font-display)" }}
+                  >
+                    {project.title[lang]}
+                  </h2>
+
+                  <p
+                    className="text-xs md:text-sm text-(--text-muted) leading-relaxed mb-6"
+                    style={{ fontFamily: "var(--font-body)" }}
+                  >
+                    {project.description[lang]}
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap gap-2 pt-4 border-t border-(--card-border)">
+                  {project.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="text-[11px] font-mono px-2.5 py-0.5 rounded-md bg-(--card-bg) border border-(--card-border) text-(--text-subtle)"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </GlassCard>
+            );
+
             return (
               <motion.div
                 key={project.id}
@@ -130,54 +201,20 @@ export default function LabPage() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
               >
-                <Link href={project.href} className="block group h-full">
-                  <GlassCard
-                    interactive
-                    className="p-6 md:p-8 h-full flex flex-col justify-between"
+                {project.external ? (
+                  <a
+                    href={project.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block group h-full"
                   >
-                    <div>
-                      <div className="flex items-center justify-between gap-4 mb-6">
-                        <div className="w-12 h-12 rounded-xl bg-(--card-bg) border border-(--card-border) flex items-center justify-center text-(--accent) group-hover:scale-110 transition-transform">
-                          <Icon size={24} />
-                        </div>
-
-                        <div className="flex items-center gap-2">
-                          <span className="text-[10px] font-bold tracking-wider uppercase px-2.5 py-1 rounded-full border border-(--card-border) bg-(--card-bg) text-(--accent)">
-                            {project.statusLabel[lang]}
-                          </span>
-                          <span className="p-2 rounded-lg text-(--text-subtle) group-hover:text-(--text-primary) transition-colors">
-                            <ArrowUpRight size={18} />
-                          </span>
-                        </div>
-                      </div>
-
-                      <h2
-                        className="text-xl font-bold text-(--accent) mb-3 group-hover:opacity-90 transition-opacity"
-                        style={{ fontFamily: "var(--font-display)" }}
-                      >
-                        {project.title[lang]}
-                      </h2>
-
-                      <p
-                        className="text-xs md:text-sm text-(--text-muted) leading-relaxed mb-6"
-                        style={{ fontFamily: "var(--font-body)" }}
-                      >
-                        {project.description[lang]}
-                      </p>
-                    </div>
-
-                    <div className="flex flex-wrap gap-2 pt-4 border-t border-(--card-border)">
-                      {project.tags.map((tag) => (
-                        <span
-                          key={tag}
-                          className="text-[11px] font-mono px-2.5 py-0.5 rounded-md bg-(--card-bg) border border-(--card-border) text-(--text-subtle)"
-                        >
-                          {tag}
-                        </span>
-                      ))}
-                    </div>
-                  </GlassCard>
-                </Link>
+                    {card}
+                  </a>
+                ) : (
+                  <Link href={project.href} className="block group h-full">
+                    {card}
+                  </Link>
+                )}
               </motion.div>
             );
           })}
