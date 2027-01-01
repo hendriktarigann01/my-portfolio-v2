@@ -4,7 +4,16 @@ export const CONTACT_INFO = {
 };
 
 export const SOCIAL_LINKS = [
-  { label: "LinkedIn", href: "https://linkedin.com/in/hendriktarigan" },
-  { label: "Instagram", href: "https://instagram.com/hendriktarigan" },
-  { label: "GitHub", href: "https://github.com/hendriktarigan" },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/muhammad-hendrik-tarigan-bbb7562a1/",
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/h.tarigannn_/",
+  },
+  {
+    label: "GitHub",
+    href: "https://github.com/hendriktarigann01",
+  },
 ];
