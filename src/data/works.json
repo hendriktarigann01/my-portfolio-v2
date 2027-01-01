@@ -455,19 +455,35 @@
       "images": [
         {
           "url": "/assets/interactive/zoolynk/1.webp",
-          "title": "Zoolynk - Home & Biome Selection"
+          "title": "Zoolynk - Mobile Home"
         },
         {
           "url": "/assets/interactive/zoolynk/2.webp",
-          "title": "Zoolynk - 3D Open-World Exploration"
+          "title": "Zoolynk - Biome Selection"
         },
         {
           "url": "/assets/interactive/zoolynk/3.webp",
-          "title": "Zoolynk - Wildlife Encyclopedia"
+          "title": "Zoolynk - 3D Terumbu Karang"
         },
         {
           "url": "/assets/interactive/zoolynk/4.webp",
-          "title": "Zoolynk - Parent Dashboard"
+          "title": "Zoolynk - 3D Hutan Tropis Indonesia"
+        },
+        {
+          "url": "/assets/interactive/zoolynk/5.webp",
+          "title": "Zoolynk - 3D Sungai & Rawa"
+        },
+        {
+          "url": "/assets/interactive/zoolynk/6.webp",
+          "title": "Zoolynk - Wildlife Encyclopedia (Unlocked)"
+        },
+        {
+          "url": "/assets/interactive/zoolynk/7.webp",
+          "title": "Zoolynk - Animal Story & Size Comparison"
+        },
+        {
+          "url": "/assets/interactive/zoolynk/8.webp",
+          "title": "Zoolynk - Parent Area"
         }
       ],
       "links": {
