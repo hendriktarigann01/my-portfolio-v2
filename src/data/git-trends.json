@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2027-01-01T03:26:21.736Z",
-  "formattedUpdatedAt": "Diperbarui 1 Januari 2027 pukul 10.26 WIB",
+  "updatedAt": "2027-01-02T03:00:58.275Z",
+  "formattedUpdatedAt": "Diperbarui 2 Januari 2027 pukul 10.00 WIB",
   "daily": [
     {
-      "id": "daily-0x0funky-agent-sprite-forge",
+      "id": "daily-physicsdolphin-nv-uefi-unlocker",
       "rank": 1,
-      "name": "0x0funky/agent-sprite-forge",
-      "owner": "0x0funky",
-      "repoName": "agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 16040,
-      "forks": 1303,
-      "starsPeriod": 1260,
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "repoName": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9751,
+      "forks": 656,
+      "starsPeriod": 1564,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        "overview": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
       }
     },
     {
@@ -30,71 +30,17 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 363687,
-      "forks": 30754,
-      "starsPeriod": 1489,
+      "stars": 364965,
+      "forks": 30857,
+      "starsPeriod": 1051,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Skills for Real Engineers. Straight from my .agents directory."
       }
     },
     {
-      "id": "daily-keygraphhq-shannon",
-      "rank": 3,
-      "name": "KeygraphHQ/shannon",
-      "owner": "KeygraphHQ",
-      "repoName": "shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 56043,
-      "forks": 6614,
-      "starsPeriod": 207,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
-      }
-    },
-    {
-      "id": "daily-opendatalab-mineru",
-      "rank": 4,
-      "name": "opendatalab/MinerU",
-      "owner": "opendatalab",
-      "repoName": "MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 90655,
-      "forks": 7275,
-      "starsPeriod": 968,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-      }
-    },
-    {
-      "id": "daily-soxoj-maigret",
-      "rank": 5,
-      "name": "soxoj/maigret",
-      "owner": "soxoj",
-      "repoName": "maigret",
-      "url": "https://github.com/soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 43016,
-      "forks": 3579,
-      "starsPeriod": 152,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
-      }
-    },
-    {
       "id": "daily-firecrawl-firecrawl",
-      "rank": 6,
+      "rank": 3,
       "name": "firecrawl/firecrawl",
       "owner": "firecrawl",
       "repoName": "firecrawl",
@@ -102,89 +48,53 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 227448,
-      "forks": 11860,
-      "starsPeriod": 1189,
+      "stars": 228434,
+      "forks": 11928,
+      "starsPeriod": 909,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
       }
     },
     {
-      "id": "daily-shinyobjectz-raea",
-      "rank": 7,
-      "name": "shinyobjectz/raea",
-      "owner": "shinyobjectz",
-      "repoName": "raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 9673,
-      "forks": 692,
-      "starsPeriod": 318,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
-      }
-    },
-    {
-      "id": "daily-hatchet-dev-hatchet",
-      "rank": 8,
-      "name": "hatchet-dev/hatchet",
-      "owner": "hatchet-dev",
-      "repoName": "hatchet",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "id": "daily-t8y2-motty",
+      "rank": 4,
+      "name": "t8y2/motty",
+      "owner": "t8y2",
+      "repoName": "motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8800,
-      "forks": 601,
-      "starsPeriod": 35,
+      "stars": 6980,
+      "forks": 632,
+      "starsPeriod": 124,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+        "overview": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
       }
     },
     {
-      "id": "daily-bytedance-deer-flow",
-      "rank": 9,
-      "name": "bytedance/deer-flow",
-      "owner": "bytedance",
-      "repoName": "deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 88349,
-      "forks": 12657,
-      "starsPeriod": 376,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
-      }
-    },
-    {
-      "id": "daily-physicsdolphin-nv-uefi-unlocker",
-      "rank": 10,
-      "name": "physicsdolphin/nv-uefi-unlocker",
-      "owner": "physicsdolphin",
-      "repoName": "nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "id": "daily-alexsjones-llmfit",
+      "rank": 5,
+      "name": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "repoName": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 7912,
-      "forks": 559,
-      "starsPeriod": 1774,
+      "stars": 42512,
+      "forks": 2815,
+      "starsPeriod": 45,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+        "overview": "Hundreds of models & providers. One command to find what runs on your hardware."
       }
     },
     {
       "id": "daily-openbmb-minicpm-o",
-      "rank": 11,
+      "rank": 6,
       "name": "OpenBMB/MiniCPM-o",
       "owner": "OpenBMB",
       "repoName": "MiniCPM-o",
@@ -192,19 +102,199 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 28091,
-      "forks": 2214,
-      "starsPeriod": 213,
+      "stars": 28404,
+      "forks": 2229,
+      "starsPeriod": 362,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "See, listen, and speak while thinking and acting."
+      }
+    },
+    {
+      "id": "daily-keygraphhq-shannon",
+      "rank": 7,
+      "name": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "repoName": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 56511,
+      "forks": 6656,
+      "starsPeriod": 444,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+      }
+    },
+    {
+      "id": "daily-soxoj-maigret",
+      "rank": 8,
+      "name": "soxoj/maigret",
+      "owner": "soxoj",
+      "repoName": "maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 43829,
+      "forks": 3631,
+      "starsPeriod": 684,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+      }
+    },
+    {
+      "id": "daily-google-osv-scanner",
+      "rank": 9,
+      "name": "google/osv-scanner",
+      "owner": "google",
+      "repoName": "osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12684,
+      "forks": 982,
+      "starsPeriod": 144,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+      }
+    },
+    {
+      "id": "daily-ladybirdbrowser-ladybird",
+      "rank": 10,
+      "name": "LadybirdBrowser/ladybird",
+      "owner": "LadybirdBrowser",
+      "repoName": "ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 73654,
+      "forks": 3563,
+      "starsPeriod": 161,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Truly independent web browser"
+      }
+    },
+    {
+      "id": "daily-unslothai-unsloth",
+      "rank": 11,
+      "name": "unslothai/unsloth",
+      "owner": "unslothai",
+      "repoName": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 86634,
+      "forks": 8134,
+      "starsPeriod": 200,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+      }
+    },
+    {
+      "id": "daily-huggingface-speech-to-speech",
+      "rank": 12,
+      "name": "huggingface/speech-to-speech",
+      "owner": "huggingface",
+      "repoName": "speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 14799,
+      "forks": 1814,
+      "starsPeriod": 195,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Build voice agents with open-source models"
+      }
+    },
+    {
+      "id": "daily-hatchet-dev-hatchet",
+      "rank": 13,
+      "name": "hatchet-dev/hatchet",
+      "owner": "hatchet-dev",
+      "repoName": "hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9175,
+      "forks": 621,
+      "starsPeriod": 309,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+      }
+    },
+    {
+      "id": "daily-nvidia-skillevaluator",
+      "rank": 14,
+      "name": "NVIDIA/SkillEvaluator",
+      "owner": "NVIDIA",
+      "repoName": "SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 5948,
+      "forks": 526,
+      "starsPeriod": 177,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
+      }
+    },
+    {
+      "id": "daily-davidhdev-react-bits",
+      "rank": 15,
+      "name": "DavidHDev/react-bits",
+      "owner": "DavidHDev",
+      "repoName": "react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 56784,
+      "forks": 2963,
+      "starsPeriod": 397,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
       }
     }
   ],
   "weekly": [
     {
-      "id": "weekly-thysrael-horizon",
+      "id": "weekly-0x0funky-agent-sprite-forge",
       "rank": 1,
+      "name": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "repoName": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 16755,
+      "forks": 1352,
+      "starsPeriod": 9273,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled."
+      }
+    },
+    {
+      "id": "weekly-thysrael-horizon",
+      "rank": 2,
       "name": "Thysrael/Horizon",
       "owner": "Thysrael",
       "repoName": "Horizon",
@@ -212,53 +302,17 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 25005,
-      "forks": 3203,
-      "starsPeriod": 8402,
+      "stars": 25302,
+      "forks": 3241,
+      "starsPeriod": 7767,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
       }
     },
     {
-      "id": "weekly-0x0funky-agent-sprite-forge",
-      "rank": 2,
-      "name": "0x0funky/agent-sprite-forge",
-      "owner": "0x0funky",
-      "repoName": "agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 16040,
-      "forks": 1303,
-      "starsPeriod": 8531,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
-      }
-    },
-    {
-      "id": "weekly-kalil0321-reverse-api-engineer",
-      "rank": 3,
-      "name": "kalil0321/reverse-api-engineer",
-      "owner": "kalil0321",
-      "repoName": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 17426,
-      "forks": 1611,
-      "starsPeriod": 7424,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
-      }
-    },
-    {
       "id": "weekly-opendatalab-mineru",
-      "rank": 4,
+      "rank": 3,
       "name": "opendatalab/MinerU",
       "owner": "opendatalab",
       "repoName": "MinerU",
@@ -266,35 +320,35 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 90655,
-      "forks": 7275,
-      "starsPeriod": 4706,
+      "stars": 91040,
+      "forks": 7311,
+      "starsPeriod": 5320,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
       }
     },
     {
-      "id": "weekly-panniantong-agent-reach",
-      "rank": 5,
-      "name": "Panniantong/Agent-Reach",
-      "owner": "Panniantong",
-      "repoName": "Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "id": "weekly-kalil0321-reverse-api-engineer",
+      "rank": 4,
+      "name": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "repoName": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 131813,
-      "forks": 11828,
-      "starsPeriod": 8475,
+      "stars": 18458,
+      "forks": 1697,
+      "starsPeriod": 7012,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+        "overview": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
       }
     },
     {
       "id": "weekly-bittersecurity-decepticon",
-      "rank": 6,
+      "rank": 5,
       "name": "BitterSecurity/Decepticon",
       "owner": "BitterSecurity",
       "repoName": "Decepticon",
@@ -302,35 +356,35 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 33261,
-      "forks": 5873,
-      "starsPeriod": 9499,
+      "stars": 34340,
+      "forks": 6071,
+      "starsPeriod": 9949,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Autonomous Hacking Agent for Red Team"
       }
     },
     {
-      "id": "weekly-nextlevelbuilder-ui-ux-pro-max-skill",
-      "rank": 7,
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "owner": "nextlevelbuilder",
-      "repoName": "ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "id": "weekly-panniantong-agent-reach",
+      "rank": 6,
+      "name": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "repoName": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 177416,
-      "forks": 18316,
-      "starsPeriod": 8164,
+      "stars": 132243,
+      "forks": 11877,
+      "starsPeriod": 8655,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+        "overview": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
       }
     },
     {
       "id": "weekly-anhao-ai-pose-gallery-zh",
-      "rank": 8,
+      "rank": 7,
       "name": "anhao/ai-pose-gallery-zh",
       "owner": "anhao",
       "repoName": "ai-pose-gallery-zh",
@@ -338,35 +392,35 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 13757,
-      "forks": 3450,
-      "starsPeriod": 2643,
+      "stars": 14029,
+      "forks": 3502,
+      "starsPeriod": 2851,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)"
       }
     },
     {
-      "id": "weekly-sergebulaev-linkedin-skills",
-      "rank": 9,
-      "name": "sergebulaev/linkedin-skills",
-      "owner": "sergebulaev",
-      "repoName": "linkedin-skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "id": "weekly-nextlevelbuilder-ui-ux-pro-max-skill",
+      "rank": 8,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "repoName": "ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 9806,
-      "forks": 1243,
-      "starsPeriod": 2947,
+      "stars": 178025,
+      "forks": 18379,
+      "starsPeriod": 6816,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+        "overview": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
       }
     },
     {
       "id": "weekly-shinyobjectz-raea",
-      "rank": 10,
+      "rank": 9,
       "name": "shinyobjectz/raea",
       "owner": "shinyobjectz",
       "repoName": "raea",
@@ -374,17 +428,71 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 9673,
-      "forks": 692,
-      "starsPeriod": 2488,
+      "stars": 10351,
+      "forks": 734,
+      "starsPeriod": 3557,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
       }
     },
     {
-      "id": "weekly-gamer92000-echo-dot-assist",
+      "id": "weekly-sergebulaev-linkedin-skills",
+      "rank": 10,
+      "name": "sergebulaev/linkedin-skills",
+      "owner": "sergebulaev",
+      "repoName": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 9975,
+      "forks": 1247,
+      "starsPeriod": 3072,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT."
+      }
+    },
+    {
+      "id": "weekly-openbmb-voxcpm",
       "rank": 11,
+      "name": "OpenBMB/VoxCPM",
+      "owner": "OpenBMB",
+      "repoName": "VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 47289,
+      "forks": 5336,
+      "starsPeriod": 2621,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
+      }
+    },
+    {
+      "id": "weekly-bytedance-deer-flow",
+      "rank": 12,
+      "name": "bytedance/deer-flow",
+      "owner": "bytedance",
+      "repoName": "deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 88640,
+      "forks": 12701,
+      "starsPeriod": 1784,
+      "periodLabel": "minggu ini",
+      "aiSummary": {
+        "overview": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+      }
+    },
+    {
+      "id": "weekly-gamer92000-echo-dot-assist",
+      "rank": 13,
       "name": "Gamer92000/echo-dot-assist",
       "owner": "Gamer92000",
       "repoName": "echo-dot-assist",
@@ -392,66 +500,30 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4845,
-      "forks": 431,
-      "starsPeriod": 1532,
+      "stars": 4961,
+      "forks": 440,
+      "starsPeriod": 1356,
       "periodLabel": "minggu ini",
       "aiSummary": {
         "overview": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud."
       }
     },
     {
-      "id": "weekly-google-or-tools",
-      "rank": 12,
-      "name": "google/or-tools",
-      "owner": "google",
-      "repoName": "or-tools",
-      "url": "https://github.com/google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 17051,
-      "forks": 2821,
-      "starsPeriod": 2299,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "Google's Operations Research tools:"
-      }
-    },
-    {
-      "id": "weekly-ccch1mneyyy-dsh-go",
-      "rank": 13,
-      "name": "ccch1mneyyy/dsh-Go",
-      "owner": "ccch1mneyyy",
-      "repoName": "dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "language": "Dart",
-      "languageColor": "#888888",
-      "stars": 87483,
-      "forks": 3605,
-      "starsPeriod": 13294,
-      "periodLabel": "minggu ini",
-      "aiSummary": {
-        "overview": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
-      }
-    },
-    {
-      "id": "weekly-leonxlnx-cinetic",
+      "id": "weekly-nvidia-warp",
       "rank": 14,
-      "name": "Leonxlnx/cinetic",
-      "owner": "Leonxlnx",
-      "repoName": "cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 16996,
-      "forks": 1101,
-      "starsPeriod": 4689,
+      "name": "NVIDIA/warp",
+      "owner": "NVIDIA",
+      "repoName": "warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 9096,
+      "forks": 902,
+      "starsPeriod": 1550,
       "periodLabel": "minggu ini",
       "aiSummary": {
-        "overview": "Cinematic launch films and motion design from code, directed by your coding agent."
+        "overview": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
       }
     }
   ],
@@ -466,35 +538,17 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 33261,
-      "forks": 5873,
-      "starsPeriod": 26025,
+      "stars": 34340,
+      "forks": 6071,
+      "starsPeriod": 26819,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Autonomous Hacking Agent for Red Team"
       }
     },
     {
-      "id": "monthly-jesdga95-basalt",
-      "rank": 2,
-      "name": "jesdga95/basalt",
-      "owner": "jesdga95",
-      "repoName": "basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 11466,
-      "forks": 2017,
-      "starsPeriod": 8937,
-      "periodLabel": "bulan ini",
-      "aiSummary": {
-        "overview": "Local inference engine optimized for NVIDIA Blackwell"
-      }
-    },
-    {
       "id": "monthly-leonxlnx-cinetic",
-      "rank": 3,
+      "rank": 2,
       "name": "Leonxlnx/cinetic",
       "owner": "Leonxlnx",
       "repoName": "cinetic",
@@ -502,12 +556,30 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 16996,
-      "forks": 1101,
-      "starsPeriod": 15206,
+      "stars": 17381,
+      "forks": 1126,
+      "starsPeriod": 15627,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Cinematic launch films and motion design from code, directed by your coding agent."
+      }
+    },
+    {
+      "id": "monthly-jesdga95-basalt",
+      "rank": 3,
+      "name": "jesdga95/basalt",
+      "owner": "jesdga95",
+      "repoName": "basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 11677,
+      "forks": 2075,
+      "starsPeriod": 9088,
+      "periodLabel": "bulan ini",
+      "aiSummary": {
+        "overview": "Local inference engine optimized for NVIDIA Blackwell"
       }
     },
     {
@@ -517,15 +589,15 @@
       "owner": "0x0funky",
       "repoName": "agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 16040,
-      "forks": 1303,
-      "starsPeriod": 9413,
+      "stars": 16755,
+      "forks": 1352,
+      "starsPeriod": 10223,
       "periodLabel": "bulan ini",
       "aiSummary": {
-        "overview": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        "overview": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled."
       }
     },
     {
@@ -538,30 +610,30 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 28312,
-      "forks": 2655,
-      "starsPeriod": 9119,
+      "stars": 28459,
+      "forks": 2666,
+      "starsPeriod": 9245,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica"
       }
     },
     {
-      "id": "monthly-google-gemini-demolab",
+      "id": "monthly-stablyai-orca",
       "rank": 6,
-      "name": "google-gemini/demolab",
-      "owner": "google-gemini",
-      "repoName": "demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "languageColor": "#f7df1e",
-      "stars": 12301,
-      "forks": 760,
-      "starsPeriod": 8854,
+      "name": "stablyai/orca",
+      "owner": "stablyai",
+      "repoName": "orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 230042,
+      "forks": 15068,
+      "starsPeriod": 81861,
       "periodLabel": "bulan ini",
       "aiSummary": {
-        "overview": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+        "overview": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
       }
     },
     {
@@ -571,38 +643,20 @@
       "owner": "BaaRai",
       "repoName": "ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 61099,
-      "forks": 22040,
-      "starsPeriod": 34539,
+      "stars": 61935,
+      "forks": 22378,
+      "starsPeriod": 34058,
       "periodLabel": "bulan ini",
       "aiSummary": {
-        "overview": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
-      }
-    },
-    {
-      "id": "monthly-stablyai-orca",
-      "rank": 8,
-      "name": "stablyai/orca",
-      "owner": "stablyai",
-      "repoName": "orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 228453,
-      "forks": 14950,
-      "starsPeriod": 82420,
-      "periodLabel": "bulan ini",
-      "aiSummary": {
-        "overview": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+        "overview": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes."
       }
     },
     {
       "id": "monthly-thysrael-horizon",
-      "rank": 9,
+      "rank": 8,
       "name": "Thysrael/Horizon",
       "owner": "Thysrael",
       "repoName": "Horizon",
@@ -610,12 +664,30 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 25005,
-      "forks": 3203,
-      "starsPeriod": 9553,
+      "stars": 25302,
+      "forks": 3241,
+      "starsPeriod": 9857,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+      }
+    },
+    {
+      "id": "monthly-google-gemini-demolab",
+      "rank": 9,
+      "name": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "repoName": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 12474,
+      "forks": 765,
+      "starsPeriod": 8586,
+      "periodLabel": "bulan ini",
+      "aiSummary": {
+        "overview": "Skills, prompts, and scripts used to build and reproduce Gemini model demos"
       }
     },
     {
@@ -628,9 +700,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f7df1e",
-      "stars": 13756,
-      "forks": 1591,
-      "starsPeriod": 5392,
+      "stars": 13835,
+      "forks": 1598,
+      "starsPeriod": 5453,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "OpenAI Plugins"
@@ -646,9 +718,9 @@
       "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": 4775,
-      "forks": 759,
-      "starsPeriod": 3224,
+      "stars": 5052,
+      "forks": 779,
+      "starsPeriod": 3323,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea."
@@ -664,9 +736,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 17426,
-      "forks": 1611,
-      "starsPeriod": 12054,
+      "stars": 18458,
+      "forks": 1697,
+      "starsPeriod": 13093,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
@@ -682,30 +754,30 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 8893,
-      "forks": 863,
-      "starsPeriod": 3932,
+      "stars": 8989,
+      "forks": 867,
+      "starsPeriod": 3993,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "Skills for the Gemini API, SDK and model/agent interactions"
       }
     },
     {
-      "id": "monthly-voltagent-awesome-design-md",
+      "id": "monthly-fastrepl-anarlog",
       "rank": 14,
-      "name": "VoltAgent/awesome-design-md",
-      "owner": "VoltAgent",
-      "repoName": "awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "Other",
-      "languageColor": "#a0aab2",
-      "stars": 149940,
-      "forks": 15838,
-      "starsPeriod": 20367,
+      "name": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "repoName": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15584,
+      "forks": 1134,
+      "starsPeriod": 5578,
       "periodLabel": "bulan ini",
       "aiSummary": {
-        "overview": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+        "overview": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
       }
     },
     {
@@ -718,9 +790,9 @@
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "language": "Dart",
       "languageColor": "#888888",
-      "stars": 87483,
-      "forks": 3605,
-      "starsPeriod": 54433,
+      "stars": 88893,
+      "forks": 3635,
+      "starsPeriod": 54919,
       "periodLabel": "bulan ini",
       "aiSummary": {
         "overview": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
@@ -729,21 +801,21 @@
   ],
   "repositories": [
     {
-      "id": "daily-0x0funky-agent-sprite-forge",
+      "id": "daily-physicsdolphin-nv-uefi-unlocker",
       "rank": 1,
-      "name": "0x0funky/agent-sprite-forge",
-      "owner": "0x0funky",
-      "repoName": "agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 16040,
-      "forks": 1303,
-      "starsPeriod": 1260,
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "repoName": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 9751,
+      "forks": 656,
+      "starsPeriod": 1564,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+        "overview": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
       }
     },
     {
@@ -756,71 +828,17 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 363687,
-      "forks": 30754,
-      "starsPeriod": 1489,
+      "stars": 364965,
+      "forks": 30857,
+      "starsPeriod": 1051,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Skills for Real Engineers. Straight from my .agents directory."
       }
     },
     {
-      "id": "daily-keygraphhq-shannon",
-      "rank": 3,
-      "name": "KeygraphHQ/shannon",
-      "owner": "KeygraphHQ",
-      "repoName": "shannon",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 56043,
-      "forks": 6614,
-      "starsPeriod": 207,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
-      }
-    },
-    {
-      "id": "daily-opendatalab-mineru",
-      "rank": 4,
-      "name": "opendatalab/MinerU",
-      "owner": "opendatalab",
-      "repoName": "MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 90655,
-      "forks": 7275,
-      "starsPeriod": 968,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
-      }
-    },
-    {
-      "id": "daily-soxoj-maigret",
-      "rank": 5,
-      "name": "soxoj/maigret",
-      "owner": "soxoj",
-      "repoName": "maigret",
-      "url": "https://github.com/soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 43016,
-      "forks": 3579,
-      "starsPeriod": 152,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
-      }
-    },
-    {
       "id": "daily-firecrawl-firecrawl",
-      "rank": 6,
+      "rank": 3,
       "name": "firecrawl/firecrawl",
       "owner": "firecrawl",
       "repoName": "firecrawl",
@@ -828,89 +846,53 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 227448,
-      "forks": 11860,
-      "starsPeriod": 1189,
+      "stars": 228434,
+      "forks": 11928,
+      "starsPeriod": 909,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
       }
     },
     {
-      "id": "daily-shinyobjectz-raea",
-      "rank": 7,
-      "name": "shinyobjectz/raea",
-      "owner": "shinyobjectz",
-      "repoName": "raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 9673,
-      "forks": 692,
-      "starsPeriod": 318,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
-      }
-    },
-    {
-      "id": "daily-hatchet-dev-hatchet",
-      "rank": 8,
-      "name": "hatchet-dev/hatchet",
-      "owner": "hatchet-dev",
-      "repoName": "hatchet",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "id": "daily-t8y2-motty",
+      "rank": 4,
+      "name": "t8y2/motty",
+      "owner": "t8y2",
+      "repoName": "motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8800,
-      "forks": 601,
-      "starsPeriod": 35,
+      "stars": 6980,
+      "forks": 632,
+      "starsPeriod": 124,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+        "overview": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker."
       }
     },
     {
-      "id": "daily-bytedance-deer-flow",
-      "rank": 9,
-      "name": "bytedance/deer-flow",
-      "owner": "bytedance",
-      "repoName": "deer-flow",
-      "url": "https://github.com/bytedance/deer-flow",
-      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 88349,
-      "forks": 12657,
-      "starsPeriod": 376,
-      "periodLabel": "hari ini",
-      "aiSummary": {
-        "overview": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
-      }
-    },
-    {
-      "id": "daily-physicsdolphin-nv-uefi-unlocker",
-      "rank": 10,
-      "name": "physicsdolphin/nv-uefi-unlocker",
-      "owner": "physicsdolphin",
-      "repoName": "nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "id": "daily-alexsjones-llmfit",
+      "rank": 5,
+      "name": "AlexsJones/llmfit",
+      "owner": "AlexsJones",
+      "repoName": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 7912,
-      "forks": 559,
-      "starsPeriod": 1774,
+      "stars": 42512,
+      "forks": 2815,
+      "starsPeriod": 45,
       "periodLabel": "hari ini",
       "aiSummary": {
-        "overview": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series."
+        "overview": "Hundreds of models & providers. One command to find what runs on your hardware."
       }
     },
     {
       "id": "daily-openbmb-minicpm-o",
-      "rank": 11,
+      "rank": 6,
       "name": "OpenBMB/MiniCPM-o",
       "owner": "OpenBMB",
       "repoName": "MiniCPM-o",
@@ -918,12 +900,174 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 28091,
-      "forks": 2214,
-      "starsPeriod": 213,
+      "stars": 28404,
+      "forks": 2229,
+      "starsPeriod": 362,
       "periodLabel": "hari ini",
       "aiSummary": {
         "overview": "See, listen, and speak while thinking and acting."
+      }
+    },
+    {
+      "id": "daily-keygraphhq-shannon",
+      "rank": 7,
+      "name": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "repoName": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 56511,
+      "forks": 6656,
+      "starsPeriod": 444,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production."
+      }
+    },
+    {
+      "id": "daily-soxoj-maigret",
+      "rank": 8,
+      "name": "soxoj/maigret",
+      "owner": "soxoj",
+      "repoName": "maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 43829,
+      "forks": 3631,
+      "starsPeriod": 684,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites"
+      }
+    },
+    {
+      "id": "daily-google-osv-scanner",
+      "rank": 9,
+      "name": "google/osv-scanner",
+      "owner": "google",
+      "repoName": "osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12684,
+      "forks": 982,
+      "starsPeriod": 144,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
+      }
+    },
+    {
+      "id": "daily-ladybirdbrowser-ladybird",
+      "rank": 10,
+      "name": "LadybirdBrowser/ladybird",
+      "owner": "LadybirdBrowser",
+      "repoName": "ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 73654,
+      "forks": 3563,
+      "starsPeriod": 161,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Truly independent web browser"
+      }
+    },
+    {
+      "id": "daily-unslothai-unsloth",
+      "rank": 11,
+      "name": "unslothai/unsloth",
+      "owner": "unslothai",
+      "repoName": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 86634,
+      "forks": 8134,
+      "starsPeriod": 200,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+      }
+    },
+    {
+      "id": "daily-huggingface-speech-to-speech",
+      "rank": 12,
+      "name": "huggingface/speech-to-speech",
+      "owner": "huggingface",
+      "repoName": "speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 14799,
+      "forks": 1814,
+      "starsPeriod": 195,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Build voice agents with open-source models"
+      }
+    },
+    {
+      "id": "daily-hatchet-dev-hatchet",
+      "rank": 13,
+      "name": "hatchet-dev/hatchet",
+      "owner": "hatchet-dev",
+      "repoName": "hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 9175,
+      "forks": 621,
+      "starsPeriod": 309,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows"
+      }
+    },
+    {
+      "id": "daily-nvidia-skillevaluator",
+      "rank": 14,
+      "name": "NVIDIA/SkillEvaluator",
+      "owner": "NVIDIA",
+      "repoName": "SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 5948,
+      "forks": 526,
+      "starsPeriod": 177,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository."
+      }
+    },
+    {
+      "id": "daily-davidhdev-react-bits",
+      "rank": 15,
+      "name": "DavidHDev/react-bits",
+      "owner": "DavidHDev",
+      "repoName": "react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "languageColor": "#f7df1e",
+      "stars": 56784,
+      "forks": 2963,
+      "starsPeriod": 397,
+      "periodLabel": "hari ini",
+      "aiSummary": {
+        "overview": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents."
       }
     }
   ]
